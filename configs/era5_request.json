@@ -1,0 +1,44 @@
+{
+  "dataset": "reanalysis-era5-single-levels",
+  "nivel_atmosferico": "superficie (vento 10 m; temperatura e ponto de orvalho 2 m)",
+  "resolucao_espacial": "0.25 graus (~28 km)",
+  "resolucao_temporal": "horaria (UTC)",
+  "request": {
+    "product_type": [
+      "reanalysis"
+    ],
+    "variable": [
+      "10m_u_component_of_wind",
+      "10m_v_component_of_wind",
+      "2m_dewpoint_temperature",
+      "2m_temperature"
+    ],
+    "year": [
+      "2026"
+    ],
+    "month": [
+      "10"
+    ],
+    "day": [
+      "23"
+    ],
+    "time": [
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00"
+    ],
+    "data_format": "netcdf",
+    "download_format": "unarchived",
+    "area": [
+      -23,
+      -46.25,
+      -23.5,
+      -45.75
+    ]
+  }
+}

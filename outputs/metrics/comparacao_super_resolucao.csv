@@ -1,0 +1,7 @@
+imagem_original,versao,arquivo_vinculado,resolucao,detectado,yolo_conf,area_aparente_px,proporcao_imagem_%,iou_mascara_vs_original
+pluma1.jpg,Original,pluma1.jpg,392x397,True,0.8542,40953,26.315,1.0
+pluma1.jpg,Baixa_Resolucao_LR,pluma1_LR_98x99.jpg,98x99,True,0.8118,2964,30.55,0.8474
+pluma1.jpg,Super_Resolucao_SR,pluma1_SR_392x396.jpg,392x396,True,0.7665,46517,29.966,0.8721
+pluma2.jpg,Original,pluma2.jpg,387x382,True,0.7066,45411,30.718,1.0
+pluma2.jpg,Baixa_Resolucao_LR,pluma2_LR_97x96.jpg,97x96,True,0.7303,2759,29.628,0.9542
+pluma2.jpg,Super_Resolucao_SR,pluma2_SR_388x384.jpg,388x384,True,0.7134,46416,31.153,0.9437

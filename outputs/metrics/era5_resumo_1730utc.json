@@ -1,0 +1,36 @@
+{
+  "alvo_lat": -23.271,
+  "alvo_lon": -45.9508,
+  "alvo_utc": "2026-10-23 17:30:00 UTC",
+  "alvo_local_brt": "2026-10-23 14:30:00 BRT",
+  "celula_grade_mais_proxima": {
+    "lat_grade": -23.25,
+    "lon_grade": -46.0,
+    "hora_grade_utc": "2026-10-23 18:00:00",
+    "distancia_ate_fabrica_km": 5.55,
+    "u10_ms": 2.383,
+    "v10_ms": -1.448,
+    "vel_vento_ms": 2.789,
+    "vel_vento_kmh": 10.04,
+    "dir_para_onde_sopra_graus": 121.3,
+    "setor_para_onde_sopra": "SE",
+    "dir_meteorologica_de_onde_vem_graus": 301.3,
+    "setor_de_onde_vem": "NO",
+    "temp_2m_C": 21.46,
+    "ponto_orvalho_2m_C": 18.26,
+    "umidade_relativa_%": 82.0
+  },
+  "interpolacao_espaco_temporal_linear": {
+    "u10_ms": 2.546,
+    "v10_ms": -1.787,
+    "vel_vento_ms": 3.11,
+    "vel_vento_kmh": 11.2,
+    "dir_para_onde_sopra_graus": 125.1,
+    "setor_para_onde_sopra": "SE",
+    "dir_meteorologica_de_onde_vem_graus": 305.1,
+    "setor_de_onde_vem": "NO",
+    "temp_2m_C": 21.01,
+    "ponto_orvalho_2m_C": 18.17,
+    "umidade_relativa_%": 83.8
+  }
+}

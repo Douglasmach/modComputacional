@@ -1,0 +1,20 @@
+{
+  "model_base": "yolov8n.pt",
+  "params": {
+    "data": "/content/smoke-2/data.yaml",
+    "epochs": 50,
+    "imgsz": 640,
+    "batch": 16,
+    "seed": 42,
+    "deterministic": true,
+    "patience": 15,
+    "fliplr": 0.5,
+    "flipud": 0.0,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "degrees": 5.0,
+    "project": "/content/drive/MyDrive/projeto-pluma/models",
+    "name": "yolo_pluma_v1",
+    "exist_ok": true
+  }
+}

@@ -1,0 +1,12 @@
+ultralytics
+roboflow
+opencv-python
+scikit-image
+pandas
+numpy
+matplotlib
+transformers
+torch
+cdsapi>=0.7.7
+xarray
+netCDF4

@@ -1,0 +1,6 @@
+{
+  "sr_model": "caidas/swin2SR-realworld-sr-x4-64-bsrgan-psnr",
+  "fator_reducao_lr": 4,
+  "max_lado_lr": 320,
+  "conf_thres": 0.25
+}

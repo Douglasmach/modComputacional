@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cdsapirc
+*.mp4
+*.mov
+*.avi
+sam_*.pt
+data/raw/
+data/dataset_yolo/
